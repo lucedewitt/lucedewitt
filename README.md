@@ -15,11 +15,11 @@ I'm Luce DeWitt, a student at Brigham Young University-Idaho interested in Softw
 - Technologies: STMCubeIDE, VSCode, JetBrains Rider
 
 ## Projects and Work
-https://github.com/lucedewitt/TravelPlanner
-https://github.com/lucedewitt/Rust_Hangman_Game
-https://github.com/lucedewitt/Book_catalog
-https://github.com/lucedewitt/Seven_Havens_Game
-https://github.com/erschm240/wdd231-movies
+- https://github.com/lucedewitt/TravelPlanner
+- https://github.com/lucedewitt/Rust_Hangman_Game
+- https://github.com/lucedewitt/Book_catalog
+- https://github.com/lucedewitt/Seven_Havens_Game
+- https://github.com/erschm240/wdd231-movies
 
 ## Let's Connect!
 
