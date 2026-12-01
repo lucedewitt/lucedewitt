@@ -16,10 +16,15 @@ I'm Luce DeWitt, a student at Brigham Young University-Idaho interested in Softw
 
 ## Projects and Work
 - https://github.com/lucedewitt/TravelPlanner
+    - A budget tracking app I made with a team. I focused on the front-end, and used Expo Go and React Native.
 - https://github.com/lucedewitt/Rust_Hangman_Game
+   - A hangman game I made in Rust. It pulls from a list of words when choosing a secret word.
 - https://github.com/lucedewitt/Book_catalog
+   - A small catalog of inputted books. Coded in Python and uses a SQLite database.
 - https://github.com/lucedewitt/Seven_Havens_Game
+   - A simple platform game, coded in PyGame. Still under development.
 - https://github.com/erschm240/wdd231-movies
+   - A movie catalog website I coded with a partner. Made using HTML and Javascript.
 
 ## Let's Connect!
 
